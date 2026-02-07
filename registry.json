@@ -1,0 +1,108 @@
+{
+    "name": "Antropic Copy Skills",
+    "description": "A collection of premium AI agent skills from Anthropic.",
+    "items": [
+        {
+            "name": "algorithmic-art",
+            "path": "skills/algorithmic-art",
+            "type": "skill",
+            "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration."
+        },
+        {
+            "name": "brand-guidelines",
+            "path": "skills/brand-guidelines",
+            "type": "skill",
+            "description": "Applies Anthropic's official brand colors and typography to artifacts."
+        },
+        {
+            "name": "canvas-design",
+            "path": "skills/canvas-design",
+            "type": "skill",
+            "description": "Create beautiful visual art in .png and .pdf documents using design philosophy."
+        },
+        {
+            "name": "doc-coauthoring",
+            "path": "skills/doc-coauthoring",
+            "type": "skill",
+            "description": "Guide users through a structured workflow for co-authoring documentation."
+        },
+        {
+            "name": "docx",
+            "path": "skills/docx",
+            "type": "skill",
+            "description": "Create, read, edit, or manipulate Word documents (.docx files)."
+        },
+        {
+            "name": "frontend-design",
+            "path": "skills/frontend-design",
+            "type": "skill",
+            "description": "Create distinctive, production-grade frontend interfaces with high design quality."
+        },
+        {
+            "name": "internal-comms",
+            "path": "skills/internal-comms",
+            "type": "skill",
+            "description": "A set of resources to help write internal communications in company formats."
+        },
+        {
+            "name": "mcp-builder",
+            "path": "skills/mcp-builder",
+            "type": "skill",
+            "description": "Guide for creating high-quality MCP servers."
+        },
+        {
+            "name": "pdf",
+            "path": "skills/pdf",
+            "type": "skill",
+            "description": "Read, extract, merge, split, and manipulate PDF files."
+        },
+        {
+            "name": "pptx",
+            "path": "skills/pptx",
+            "type": "skill",
+            "description": "Create, edit, and manipulate PowerPoint presentations (.pptx)."
+        },
+        {
+            "name": "skill-creator",
+            "path": "skills/skill-creator",
+            "type": "skill",
+            "description": "Guide for creating effective new skills for Claude."
+        },
+        {
+            "name": "slack-gif-creator",
+            "path": "skills/slack-gif-creator",
+            "type": "skill",
+            "description": "Utilities for creating animated GIFs optimized for Slack."
+        },
+        {
+            "name": "template",
+            "path": "skills/template",
+            "type": "skill",
+            "description": "Template for creating new skills."
+        },
+        {
+            "name": "theme-factory",
+            "path": "skills/theme-factory",
+            "type": "skill",
+            "description": "Toolkit for styling artifacts with themes."
+        },
+        {
+            "name": "web-artifacts-builder",
+            "path": "skills/web-artifacts-builder",
+            "type": "skill",
+            "description": "Create elaborate, multi-component HTML artifacts using React and Tailwind."
+        },
+        {
+            "name": "webapp-testing",
+            "path": "skills/webapp-testing",
+            "type": "skill",
+            "description": "Toolkit for interacting with and testing local web applications using Playwright."
+        },
+        {
+            "name": "xlsx",
+            "path": "skills/xlsx",
+            "type": "skill",
+            "description": "Create, read, edit, and manipulate spreadsheet files (.xlsx, .csv)."
+        }
+    ]
+}
